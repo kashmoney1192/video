@@ -9,7 +9,22 @@ A simple web application that allows users to upload videos and view them in a l
 - Play videos directly in the browser
 - Shows upload date for each video
 
-## Installation
+## Deploy to Vercel (from GitHub)
+
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/kashmoney1192/video)
+
+**Quick Deploy Steps:**
+
+1. Go to [Vercel](https://vercel.com)
+2. Sign in with your GitHub account
+3. Click "Add New Project"
+4. Import this repository: `kashmoney1192/video`
+5. Click "Deploy"
+6. Your site will be live at a URL like: `https://video-xxx.vercel.app`
+
+Vercel will automatically deploy from your `main` branch whenever you push changes.
+
+## Local Installation
 
 1. Clone the repository:
 ```bash
