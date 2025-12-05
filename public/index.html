@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Video Upload & List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Video Upload & Share</h1>
+        </header>
+
+        <div class="upload-section">
+            <h2>Upload Video</h2>
+            <form id="uploadForm">
+                <input type="file" id="videoFile" accept="video/*" required>
+                <button type="submit">Upload</button>
+            </form>
+            <div id="uploadStatus"></div>
+        </div>
+
+        <div class="video-list-section">
+            <h2>Uploaded Videos</h2>
+            <div id="videoList"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
